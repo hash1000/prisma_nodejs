@@ -1,0 +1,20 @@
+{
+  "name": "prima_learning",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/hash1000/prisma_nodejs#readme",
+  "bugs": {
+    "url": "https://github.com/hash1000/prisma_nodejs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hash1000/prisma_nodejs.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
